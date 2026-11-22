@@ -245,7 +245,8 @@ scratch/              temporary files and logs (ignored by git)
 
 ## Citation
 
-Cite the software with the metadata in [CITATION.cff](CITATION.cff) (version 0.4.0).
+Cite the software with the metadata in [CITATION.cff](CITATION.cff) and the release tag
+(for example `v0.4.0`) of the version you used.
 Also cite the data sources listed in [DATA_LICENSE.md](DATA_LICENSE.md).
 
 ## Licenses

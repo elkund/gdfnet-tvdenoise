@@ -59,9 +59,7 @@ Agent conduct and engineering rules for `gdfnet-tvdenoise`.
 1. Read the relevant module and its documentation before changing behavior.
 2. When behavior or artifact fields change, update `README.md`,
    `docs/REFERENCE.md`, or `docs/REPORT_SCHEMA.md` in the same turn.
-3. Keep `__version__` in `gdfnet_tvdenoise/__init__.py` and `version` in
-   `CITATION.cff` in sync.
-4. Keep mathematical derivations and data-split rationale in the accompanying
+3. Keep mathematical derivations and data-split rationale in the accompanying
    publication.
 
 ## 4. Execution safety
