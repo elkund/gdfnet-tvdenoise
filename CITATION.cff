@@ -12,6 +12,18 @@ keywords:
   - "SURE"
   - "Morozov discrepancy principle"
   - "biomedical imaging"
+preferred-citation:
+  type: article
+  title: "Amortized Generalized Degrees of Freedom for Total Variation Denoising"
+  authors:
+    - family-names: "Eklund"
+      given-names: "Tobias"
+    - family-names: "Eklund"
+      given-names: "David"
+  year: 2026
+  journal: "arXiv preprint"
+  doi: "10.48550/arXiv.2612.20031"
+  url: "https://arxiv.org/abs/2612.20031"
 references:
   - type: conference-paper
     title: "MedMNIST Classification Decathlon: A Lightweight AutoML Benchmark for Medical Image Analysis"

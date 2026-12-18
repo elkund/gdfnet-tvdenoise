@@ -5,6 +5,9 @@ Total Variation (TV) denoising. Given a noisy image and a TV regularization
 strength, the package predicts GDF and evaluates SURE and the
 Morozov discrepancy criterion.
 
+Preprint: [Amortized Generalized Degrees of Freedom for Total Variation
+Denoising](https://arxiv.org/abs/2612.20031) (arXiv:2612.20031).
+
 ![TV regularization path and GDF and SURE curves](docs/overview.png)
 
 *Left: an abdominal CT image (224 × 224 px), its noisy observation, and TV
@@ -245,6 +248,8 @@ scratch/              temporary files and logs (ignored by git)
 
 ## Citation
 
+Cite the method with the preprint
+[arXiv:2612.20031](https://arxiv.org/abs/2612.20031).
 Cite the software with the metadata in [CITATION.cff](CITATION.cff) and the release tag
 (for example `v0.4.0`) of the version you used.
 Also cite the data sources listed in [DATA_LICENSE.md](DATA_LICENSE.md).
