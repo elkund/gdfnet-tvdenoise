@@ -2,7 +2,7 @@
 
 Neural estimation of the generalized degrees of freedom (GDF) for isotropic 2D
 Total Variation (TV) denoising. Given a noisy image and a TV regularization
-strength, the package predicts the normalized GDF and evaluates SURE and the
+strength, the package predicts GDF and evaluates SURE and the
 Morozov discrepancy criterion.
 
 ![TV regularization path and GDF and SURE curves](docs/overview.png)
