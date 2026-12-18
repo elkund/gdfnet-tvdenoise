@@ -5,8 +5,13 @@ Total Variation (TV) denoising. Given a noisy image and a TV regularization
 strength, the package predicts GDF and evaluates SURE and the
 Morozov discrepancy criterion.
 
-Preprint: [Amortized Generalized Degrees of Freedom for Total Variation
-Denoising](https://arxiv.org/abs/2612.20031) (arXiv:2612.20031).
+For the method and results, see our preprint
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*Amortized Generalized Degrees of Freedom for Total Variation Denoising*
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tobias Eklund and David Eklund<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;arXiv preprint (2026)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;DOI: [10.48550/arXiv.2612.20031](https://doi.org/10.48550/arXiv.2612.20031)<br>
 
 ![TV regularization path and GDF and SURE curves](docs/overview.png)
 
@@ -248,8 +253,8 @@ scratch/              temporary files and logs (ignored by git)
 
 ## Citation
 
-Cite the method with the preprint
-[arXiv:2612.20031](https://arxiv.org/abs/2612.20031).
+Cite the method with the preprint listed at the top of this README
+([CITATION.cff](CITATION.cff) has it as the preferred citation).
 Cite the software with the metadata in [CITATION.cff](CITATION.cff) and the release tag
 (for example `v0.4.0`) of the version you used.
 Also cite the data sources listed in [DATA_LICENSE.md](DATA_LICENSE.md).
